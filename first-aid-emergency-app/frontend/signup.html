@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Sign Up</h2>
+
+  <input id="name" placeholder="Name">
+  <input id="email" placeholder="Email">
+  <input id="emergency" placeholder="Mobile Number">
+  <input id="mobile" placeholder="Emergency Contact">
+  <input id="age" placeholder="Age">
+  <input id="gender" placeholder="Gender">
+
+  <select id="blood">
+    <option value="">Select Blood Group</option>
+    <option>A+</option><option>A-</option>
+    <option>B+</option><option>B-</option>
+    <option>AB+</option><option>AB-</option>
+    <option>O+</option><option>O-</option>
+  </select>
+
+  <input id="health" placeholder="Health Condition">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="signup()">Create Account</button>
+
+  <p>
+    Already registered?
+    <a href="index.html">Login</a>
+  </p>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+<script src="JS/firebase-config.js"></script>
+<script src="JS/auth.js"></script>
+
+</body>
+</html>

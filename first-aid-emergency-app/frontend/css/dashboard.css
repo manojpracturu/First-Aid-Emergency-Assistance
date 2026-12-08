@@ -1,0 +1,219 @@
+/* --- Professional App Theme --- */
+:root {
+  --primary-dark: #1a222e;
+  --secondary-bg: #2d3748;
+  --accent-red: #f87171;
+  --accent-green: #4ade80;
+  --text-main: #1e293b;
+  --text-muted: #94a3b8;
+  --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #fcfdfe;
+  display: flex;
+  justify-content: center;
+  color: var(--text-main);
+}
+
+.main-container {
+  width: 100%;
+  max-width: 430px;
+  padding: 24px;
+  min-height: 99vh;
+  border-radius:20px;
+  margin:10px;
+  background-color:lightblue;
+}
+
+/* --- Navigation Header --- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  margin-left: -23px;
+  margin-right:-23px;
+  margin-top:-23px;
+  padding:10px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background-color: red;
+}
+
+.header h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color:#f5f3ff;
+  font-family: sans-serif;
+}
+
+.header button {
+  background: #f1f5f9;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header button:hover { background: #e2e8f0; }
+
+/* --- Elegant Dark Profile Card --- */
+.card:first-of-type {
+  background: linear-gradient(135deg, #1a222e 0%, #111827 100%);
+  border-radius: 28px;
+  padding: 28px;
+  color: white;
+  margin-bottom: 30px;
+  box-shadow: 0 20px 30px -10px rgba(17, 24, 39, 0.4);
+
+}
+
+
+.card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.status {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.info-row {
+  display: flex;
+  gap: 16px;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.08);
+  flex: 1;
+  padding: 16px;
+  border-radius: 18px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: #f0f7ff;
+}
+
+.info-box strong {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+#bloodGroup { color: var(--accent-red); font-weight: 800; font-size: 22px; }
+#contactNumber { color: var(--accent-green); font-weight: 700; font-size: 16px; }
+
+/* --- SOS Grid Styling --- */
+.card h3:not(:first-of-type) {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.sos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.sos {
+  background: white;
+  border: 1px solid #f1f5f9;
+  border-radius: 24px;
+  padding: 24px 15px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: var(--card-shadow);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 700;
+  color: var(--text-main);
+  position: relative;
+}
+
+.sos:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.1);
+}
+
+.sos:active { transform: scale(0.95); }
+
+/* Circular Background Icon Trick */
+.sos::before {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  line-height: 50px;
+  font-size: 22px;
+}
+
+.ambulance::before { content: '🚑'; background: #f0f7ff; }
+.police::before { content: '🚓'; background: #f5f3ff; }
+.fire::before { content: '🔥'; background: #fff7ed; }
+.family::before { content: '👨‍👩‍👧'; background: #f0fdf4; }
+
+.sos span {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+  margin-top: 6px;
+}
+
+/* --- Quick Assistance List --- */
+.quick-btn {
+  width: 100%;
+  background: white;
+  border: 1px solid #f1f5f9;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 14px;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--card-shadow);
+  transition: 0.2s;
+}
+
+.quick-btn:hover { background-color: #f8fafc; }
+
+/* Profile Button at bottom (per your HTML) */
+.main-container > button {
+  width: 100%;
+  padding: 16px;
+  border-radius: 20px;
+  border: none;
+  background: var(--primary-dark);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+}

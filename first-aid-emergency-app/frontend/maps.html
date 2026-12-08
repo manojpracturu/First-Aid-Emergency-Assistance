@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RescueTrack Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/maps.css">
+</head>
+<body>
+
+    <!-- Floating UI Container -->
+    <div class="ui-container">
+
+        <!-- Search Bar -->
+        <div class="search-bar">
+            <input
+                type="text"
+                id="destination"
+                placeholder="Search location..."
+            >
+
+            <button
+                class="btn-primary"
+                onclick="getRouteToDest()"
+                title="Get Directions"
+            >
+                <i class="fa-solid fa-directions"></i>
+            </button>
+
+            <button
+                class="btn-sos"
+                onclick="triggerSOS()"
+                title="Emergency SOS"
+            >
+                SOS
+            </button>
+        </div>
+
+        <!-- Emergency Service Buttons -->
+        <div class="service-buttons">
+            <button
+                class="hospital"
+                onclick="findNearby('hospital')"
+                title="Nearby Hospitals"
+            >
+                <i class="fa-solid fa-hospital"></i>
+            </button>
+
+            <button
+                class="police"
+                onclick="findNearby('police')"
+                title="Nearby Police Stations"
+            >
+                <i class="fa-solid fa-shield-halved"></i>
+            </button>
+
+            <button
+                class="fire"
+                onclick="findNearby('fire_station')"
+                title="Nearby Fire Stations"
+            >
+                <i class="fa-solid fa-fire-extinguisher"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- ETA Information Box -->
+    <div id="eta-info" class="eta-box">
+        <div class="small">Estimated Arrival</div>
+        <div id="time-val" class="big">-- mins</div>
+        <div id="dist-val">-- km</div>
+    </div>
+
+    <!-- Map Container -->
+    <div id="map"></div>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- App Script -->
+    <script src="js/maps.js"></script>
+
+</body>
+</html>

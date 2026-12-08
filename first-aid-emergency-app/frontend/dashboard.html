@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<div class="main-container">  <!-- HEADER -->
+  <div class="header">
+    <h2>Dashboard</h2>
+    <button onclick="location.href='profile.html'">👤</button>
+  </div>
+  <!-- USER INFO -->
+  <div class="card">
+    <h3>Hello, User</h3>
+    <p class="status">
+      🚨 Emergency Mode Active – Help is just a tap away.
+    </p>
+
+    <div class="info-row">
+      <div class="info-box">
+        <strong>Blood</strong>
+        <p id="bloodGroup">A+</p>
+      </div>
+
+      <div class="info-box">
+        <strong>Contact</strong>
+        <p id="contactNumber">000-000-0000</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EMERGENCY SOS -->
+  <div class="card">
+    <h3>⚠ Emergency SOS</h3>
+
+    <div class="sos-grid">
+      <button class="sos ambulance" onclick="call('108')">
+        🚑 Ambulance<br><span>108</span>
+      </button>
+
+      <button class="sos police" onclick="call('100')">
+        🚓 Police<br><span>100</span>
+      </button>
+
+      <button class="sos fire" onclick="call('101')">
+        🔥 Fire<br><span>101</span>
+      </button>
+
+      <button class="sos family" onclick="callFamily()">
+        👨‍👩‍👧 Family<br><span>SOS</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- QUICK ASSISTANCE -->
+  <div class="card">
+    <h3>Quick Assistance</h3>
+
+    <button class="quick-btn" onclick="location.href='chatbot.html'">
+      🤖 First Aid AI
+    </button>
+
+    <button class="quick-btn" onclick="location.href='maps.html'">
+      🏥 Find Hospitals
+    </button>
+  </div>
+</div>
+
+
+
+
+  <!-- SCRIPTS -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+  <script src="js/firebase-config.js"></script>
+  <script src="js/dashboard.js"></script>
+
+</body>
+</html>

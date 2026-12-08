@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile</title>
+  <link rel="stylesheet" href="CSS/profile.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <!-- HEADER -->
+<div class="header">
+  <button class="back-btn" onclick="goBack()">🔙</button>
+  <h2>Profile</h2>
+  <button class="edit-btn" onclick="enableEdit()">✒️</button>
+</div>
+
+
+  <!-- PROFILE CARD -->
+  <div class="card profile-card">
+
+    <div class="avatar">👤</div>
+
+    <h3 id="editName">User</h3>
+    <p id="userEmail">user@email.com</p>
+
+    <hr>
+
+    <h4>Health Details</h4>
+
+    <label>Blood Group</label>
+    <input type="text" id="editBlood" disabled>
+
+    <label>Health Conditions</label>
+    <input type="text" id="editHealth" disabled>
+
+    <label>Emergency Contact</label>
+    <input type="text" id="editEmergency" disabled>
+
+    <button id="saveBtn" onclick="saveProfile()" style="display:none;">
+      💾 Save
+    </button>
+  </div>
+
+  <!-- CHAT HISTORY -->
+  <div class="card">
+    <h4>🗨️ Chat History</h4>
+    <p class="muted">No chat history available.</p>
+  </div>
+
+  <!-- SETTINGS -->
+  <div class="card">
+    <h4>⚙️ Settings</h4>
+
+    <div class="setting-row">
+      <span>Language</span>
+      <select id="language">
+        <option>English</option>
+        <option>Telugu</option>
+        <option>Hindi</option>
+        <option>Tamil</option>
+        <option>Kannada</option>
+      </select>
+    </div>
+
+    <div class="setting-row">
+      <span>Location Services</span>
+      <label class="switch">
+        <input type="checkbox" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <a href="index.html" class="logout">Logout</a>
+
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+<script src="JS/firebase-config.js"></script>
+<script src="JS/profile.js"></script>
+
+</body>
+</html>

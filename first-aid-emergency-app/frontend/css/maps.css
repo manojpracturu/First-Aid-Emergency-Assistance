@@ -1,0 +1,112 @@
+:root {
+    --primary: #4285f4;
+    --danger: #ea4335;
+    --success: #34a853;
+    --glass: rgba(20,20,20,0.9);
+}
+
+html, body {
+    margin: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+#map {
+    height: 100vh;
+    width: 100%;
+}
+
+/* UI */
+.ui-container {
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    width: 92%;
+    max-width: 500px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 8px;
+    background: var(--glass);
+    padding: 10px;
+    border-radius: 24px;
+    backdrop-filter: blur(12px);
+}
+
+.search-bar input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 14px;
+    padding: 10px 14px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-sos {
+    background: var(--danger);
+    color: white;
+    animation: pulse 2s infinite;
+}
+
+/* ETA */
+.eta-box {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    background: var(--glass);
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    display: none;
+    z-index: 1000;
+}
+
+.small { font-size: 12px; color: #aaa; }
+.big { font-size: 22px; font-weight: bold; color: var(--success); }
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(234,67,53,0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(234,67,53,0); }
+    100% { box-shadow: 0 0 0 0 rgba(234,67,53,0); }
+}
+.service-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.service-buttons button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.hospital { background: #34a853; }
+.police { background: #4285f4; }
+.fire { background: #ea4335; }
+
+.service-buttons button:active {
+    transform: scale(0.9);
+}
